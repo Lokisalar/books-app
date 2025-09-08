@@ -1,0 +1,82 @@
+body{
+
+    background-color: lightgreen;
+}
+
+#h1_1st{
+
+    text-align: center;
+    color: red ;
+}
+#h1_2nd{
+
+    text-align: center;
+  
+    color: aqua;
+
+}
+
+h3{
+
+    text-align: center;
+}
+
+h2{
+
+    background-color: brown;
+    color: aliceblue;
+    text-align: center;
+}
+
+#card1{
+
+    border: 5px solid red;
+
+    height: 400px;
+
+    width: 350px;
+
+     float: left;
+
+     margin-left: 20px;
+}
+
+#img1{
+
+
+    height: 400px;
+
+    width: 350px;
+
+}
+
+
+#card2{
+
+    border: 5px solid red;
+    height:400px;
+    width: 350px;
+    float: left;
+     margin-left: 20px;
+    
+}
+#im2{
+
+   height: 400px;
+
+   width: 350px;
+
+
+}
+#card3{
+border:5px solid red;
+height:400px;
+width:350px;
+float: left;
+margin-left: 20px;
+}
+#im3{
+    height: 400px;
+
+    width:350px;
+}
